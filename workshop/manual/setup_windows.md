@@ -69,15 +69,21 @@ sudo apt update && sudo apt install git x11-xserver-utils
 
 ### 4. Get the code, inside Ubuntu
 
-Clone the repository **inside Ubuntu** (not in a Windows folder: it would
-be very slow). In the Ubuntu terminal:
+First make your team's private copy as described in the organisers'
+e-mail (**Use this template**, **Private**). Then clone **your team's** repository **inside Ubuntu** (not in
+a Windows folder: it would be very slow). In the Ubuntu terminal, with your
+own address, keeping the folder name `AVATIC`:
 
 ```bash
 cd ~
-git clone --recursive https://github.com/Srindot/AVATIC.git
+git clone https://github.com/<owner>/avatic-<team>.git AVATIC
 cd AVATIC
 code .
 ```
+
+A private repository asks you to sign in: in VS Code, sign in with GitHub
+(Accounts icon, bottom left) and use **Git: Clone**; in a terminal, use a
+GitHub **token** as the password.
 
 `code .` opens VS Code connected to Ubuntu (the first time it installs a
 small helper).

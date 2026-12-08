@@ -8,12 +8,18 @@ There are two ways. **Choose one.**
 | You install | Docker, VS Code, a few small tools | ROS 2, Gazebo and all tools yourself |
 | Difficulty | easy | harder |
 
-Both start the same way: get the code.
+Both start the same way: get the code. **Teams:** first make your team's
+private copy as described in the organisers' e-mail (**Use this
+template**, **Private**), then clone **that** (replace the address with
+yours, keep the folder name `AVATIC`):
 
 ```bash
-git clone --recursive https://github.com/Srindot/AVATIC.git
+git clone https://github.com/<owner>/avatic-<team>.git AVATIC
 cd AVATIC
 ```
+
+Just trying it out? Clone the official repository instead:
+`git clone https://github.com/avatic-infinium26/AVATIC.git`.
 
 (If `git` is missing: `sudo apt install git`.)
 

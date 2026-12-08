@@ -58,11 +58,19 @@ xcode-select --install
 
 ## 4. Get the code
 
+First make your team's private copy as described in the organisers'
+e-mail (**Use this template**, **Private**). Then clone **your team's** repository, with your own address,
+keeping the folder name `AVATIC`:
+
 ```bash
-git clone --recursive https://github.com/Srindot/AVATIC.git
+git clone https://github.com/<owner>/avatic-<team>.git AVATIC
 cd AVATIC
 code .
 ```
+
+A private repository asks you to sign in: in VS Code, sign in with GitHub
+(Accounts icon, bottom left) and use **Git: Clone**; in a terminal, use a
+GitHub **token** as the password.
 
 (If `code` is not found: in VS Code press Cmd + Shift + P → *Shell Command:
 Install 'code' command in PATH*.)

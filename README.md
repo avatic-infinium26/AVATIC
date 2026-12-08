@@ -9,6 +9,7 @@ and score your algorithm.
 
 | Step | What to do | Where |
 |---|---|---|
+| **0. Team repo** | one member makes your team's **private** copy (**Use this template** on this repo, choose **Private**), adds the teammates | the organisers' e-mail |
 | **1. Set up** | install the simulator on your computer (Docker dev container recommended) | [Ubuntu](workshop/manual/setup_ubuntu.md) · [Windows](workshop/manual/setup_windows.md) · [macOS](workshop/manual/setup_macos.md) |
 | **2. Learn** | the rules, the commands, the camera: 7 short pages | [participant guide](docs/participants/README.md) |
 | **3. Write** | your code goes in `step()` of **`outerloop_controller/my_controller.py`** | [guide page 3](docs/participants/3_writing_your_controller.md) |
@@ -311,10 +312,13 @@ delay and the lighting.
 > a [usage page](workshop/manual/usage.md) with every command and option. The
 > summary below covers the same steps.
 
-First clone the repository (with `--recursive`):
+**Teams: work in your own private copy.** One member clicks **Use this
+template** on this repository, chooses **Private**, and adds the teammates
+as collaborators; everyone clones **that** copy (the organisers' e-mail has
+the steps).
 
 ```bash
-git clone --recursive https://github.com/Srindot/AVATIC.git
+git clone https://github.com/<owner>/avatic-<team>.git AVATIC
 cd AVATIC
 ```
 
